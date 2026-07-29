@@ -1,0 +1,128 @@
+body{
+    background:linear-gradient(gold,#dad0eb,gold,orchid,blue,gold);
+}
+h1{
+    text-align:center;
+    color:#333;
+    background-color:blue;
+    padding:60px;
+    font-size:40px;
+
+    
+
+
+}
+nav a{
+    margin-right:50px;
+    font-size:20px;
+    text-align:right center;
+    padding: 30px;
+
+    
+}
+.profile{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid;
+    display:block;
+    margin:11px;
+   
+    
+
+
+}
+.card-course{
+    background:orchid;
+    margin:20px;
+    border-radius:9px;
+   
+    
+}
+h2{
+    color:black;
+    margin:10px;
+    padding:10px;
+   
+   
+}
+dev class{
+    color:red;
+}
+.project{
+    background:lightblue;
+    margin:20px;
+    padding:10px;
+    text-align: center;
+}
+.phone{
+    padding:10px;
+    margin: 20px;
+    background:aqua;text-align: center;
+}
+.card{
+    display:inline-block;
+    background:#1976d2;
+    color:white;
+    padding:10px 20px;
+    margin:30px;
+    border-radius:20px;
+    padding:10px;
+}
+.course{
+    text-align: center;
+}
+.github {
+  background-color:palegreen;
+  color:black;
+  padding:10px;
+}
+.github:hover {
+  background-color: #444d56;
+}
+
+.linkedin {
+  background-color:gold;
+  color:black;
+  margin:50px;
+  padding:10px;
+  
+}
+.linkedin:hover {
+  background-color: #005987;
+  margin:20px;
+  
+}
+
+.leetcode {
+  background-color:green;
+  color: #ffffff;
+  padding:10px;
+}
+.leetcode:hover {
+  background-color: #745a46;
+}
+
+.alignment{
+    margin-left:105px;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+h4{
+    text-align: center;
+}
+.study{
+    text-align: center;
+}
+.hero-card{
+    text-align: center;
+}
+.ship{
+    text-align: center;
+}
+.web{
+    text-align: center;
+}
